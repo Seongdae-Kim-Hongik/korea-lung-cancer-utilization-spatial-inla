@@ -1,0 +1,24 @@
+{
+  "study_id": "korea-lung-cancer-utilization-spatialplus-2011-2024",
+  "outcome": "Treated lung cancer patient-years (ICD-10 C34) across 229 Korean districts (2011-2024)",
+  "analytic_rows": 3200,
+  "years": "2011-2024",
+  "family": "nbinomial",
+  "covariates": [
+    "urban_population_share",
+    "physicians_per_1000",
+    "sex_ratio",
+    "fiscal_autonomy",
+    "pop80_share",
+    "general_recipient_rate",
+    "university_graduate_share",
+    "smoking_rate",
+    "obesity_rate",
+    "walking_rate",
+    "public_sport_fac_per100k",
+    "screening_uptake",
+    "clinics_per100k"
+  ],
+  "negative_control": "hit_and_run_rate",
+  "inla_threads": "1:1"
+}
